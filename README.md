@@ -1,6 +1,8 @@
 # Ahavah Portfolio
 
-A personal portfolio for Ihunanya Joyce, presenting her work and learning journey as an aspiring AI Engineer and Backend Developer.
+**Primary focus:** Backend Development · **Secondary focus:** AI Engineering
+
+A personal portfolio for Ihunanya Joyce, presenting her work and learning journey as an aspiring Backend Developer, with AI Engineering as a secondary area of growth.
 
 ## Built with
 
