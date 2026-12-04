@@ -50,3 +50,29 @@
   .hero-tech{gap:16px;margin-top:23px}
   .hero-photo{width:min(390px,100%);height:420px;align-self:center;margin-top:5px}
 }
+
+
+/* Keep the original portrait unchanged; use a circular frame to present it. */
+.hero-photo{
+  width:min(440px,100%);
+  height:440px;
+  border:2px solid rgba(141,93,255,.72);
+  border-radius:50%;
+  padding:0;
+  overflow:hidden;
+  background:radial-gradient(circle at 50% 45%,rgba(105,70,210,.24),rgba(13,17,35,.96) 72%);
+  box-shadow:0 0 0 10px rgba(141,93,255,.07),0 18px 65px rgba(71,48,155,.25);
+}
+.hero-photo:before{display:none}
+.hero-photo .portrait-glow{display:none}
+.hero-photo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center bottom;
+  border-radius:50%;
+  filter:none;
+}
+@media(max-width:680px){
+  .hero-photo{width:min(390px,100%);height:390px;margin-top:10px}
+}
